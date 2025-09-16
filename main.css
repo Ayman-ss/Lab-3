@@ -1,0 +1,17 @@
+header {
+    text-align: center;
+    background-color: red;
+    color: white;
+}
+#first{
+    color: green
+}
+
+.second{
+    color: orangered
+}
+#customfooter {
+    text-align: center;
+    background-color: blue;
+    color: black;
+}
